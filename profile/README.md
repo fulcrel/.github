@@ -1,0 +1,20 @@
+<h1 align="center">Fulcrel</h1>
+
+<p align="center">
+  <strong>AI as the fulcrum — freeing human energy to create greater value.</strong>
+</p>
+
+---
+
+## Open-Source Projects
+
+| Project | What It Does | Core Design | License |
+|---|---|---|---|
+| [**Vettia**](https://github.com/fulcrel/vettia) | Self-hosted AI-era technical screening platform. Candidates build 60-minute open-ended prototypes in their own IDE &amp; AI tools; interviewers get structured **40/40/20** evaluation reports. | Node.js 22 built-in SQLite (WAL), zero external DB, dual-track recording, multi-LLM gateway | MIT |
+| [**Mindskill**](https://github.com/fulcrel/mindskill) | Auditable, testable persona compiler for AI agents — distill verified writings, transcripts, notes, and chats into portable Agent Skills. | Zero runtime dependencies, attribution filtering, deterministic &amp; LLM-as-Judge eval | MIT |
+
+## Engineering Principles
+
+- **Local-First &amp; Self-Hostable**: Minimal external dependencies and 30-second startup so teams own their data, privacy, and workflows.
+- **Auditable Over Black-Box**: Deterministic guardrails, explicit evidence citations, and honest confidence boundaries instead of opaque AI scores.
+- **Model-Agnostic**: Works with OpenAI-compatible gateways (vLLM, Ollama, DeepSeek, Bailian, OpenRouter), Anthropic, and Gemini — never locked into a single vendor.

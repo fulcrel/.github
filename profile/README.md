@@ -1,7 +1,7 @@
 <h1 align="center">Fulcrel</h1>
 
 <p align="center">
-  <strong>AI as the fulcrum — freeing human energy to create greater value.</strong>
+  <strong>With AI as the fulcrum, unlock greater value.</strong>
 </p>
 
 ---

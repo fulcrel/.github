@@ -1,4 +1,12 @@
-<h1 align="center">Fulcrel</h1>
+<p align="center">
+  <a href="https://fulcrel.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://fulcrel.com/brand/fulcrel-logo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://fulcrel.com/brand/fulcrel-logo-light.svg" />
+      <img alt="Fulcrel" src="https://fulcrel.com/brand/fulcrel-logo-light.svg" height="44" />
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <strong>With AI as the fulcrum, unlock greater value.</strong>
